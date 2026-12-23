@@ -1,0 +1,13 @@
+# Estado da interface do Obsidian
+.obsidian/workspace.json
+
+# Arquivos internos dos plugins
+.obsidian/plugins/
+
+# Lixeira do Obsidian
+.trash/
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+*.tmp
