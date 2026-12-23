@@ -28,6 +28,7 @@ git status
 
 Veja se existem arquivos modificados, novos ou removidos.
 
+Pular
 ### Passo 3 — Buscar alterações do GitHub
 
 ```bash
@@ -46,6 +47,7 @@ git add -A
 
 Esse comando prepara arquivos novos, modificados e removidos para o próximo commit. As regras do `.gitignore` continuam sendo respeitadas.
 
+Pular
 ### Passo 5 — Conferir o que será registrado
 
 ```bash
