@@ -778,6 +778,222 @@ A Taverna Asa de Dragão permanece em funcionamento sob a administração de Lun
 
 **Observação geral:** Os registros de Lunabel, Belily e da Taverna Asa de Dragão deverão ser atualizados conforme novas informações e acontecimentos forem estabelecidos durante a campanha. Informações desconhecidas não devem ser tratadas como fatos confirmados.
 
+
+---
+## 10.5. Guilda Escudo Solar
+
+### Identificação da organização
+
+- **Nome:** Escudo Solar.
+    
+- **Tipo:** Associação profissional de aventureiros.
+    
+- **Área de atuação:** Daggerford e arredores.
+    
+- **Gerente:** Duskin.
+    
+- **Sede ou localização física:** Não estabelecida.
+    
+- **Situação atual:** Organização estabelecida; detalhes operacionais ainda em desenvolvimento.
+    
+
+### Natureza e finalidade
+
+A Escudo Solar atua como intermediária entre pessoas ou instituições que necessitam de serviços e aventureiros capazes de realizá-los.
+
+A guilda recebe solicitações de cidadãos, comerciantes, autoridades e outros contratantes, registra aventureiros, identifica suas habilidades e procura encaminhá-los a trabalhos compatíveis. Também poderá organizar operações que exijam a participação de vários aventureiros.
+
+As oportunidades não se limitam a atividades de combate. Poderão envolver coleta, exploração, artesanato, produção, investigação, proteção e outros serviços adequados às capacidades dos membros.
+
+### Registro de aventureiros
+
+- O registro de aventureiros é gratuito.
+    
+- Cada aventureiro registrado recebe uma Pedra de XP.
+    
+- A pedra começa na cor preta.
+    
+- A progressão da pedra representa o nível de aventureiro reconhecido pela guilda.
+    
+
+### Intermediação e remuneração
+
+- **Comissão da guilda:** 15% do valor de cada contrato concluído.
+    
+- **Parcela destinada aos aventureiros:** 85% do valor do contrato.
+    
+- **Condição para cobrança:** A comissão é recebida após a conclusão do trabalho e sua validação.
+    
+- **Divisão entre participantes:** Quando vários aventureiros participarem, a divisão dos 85% ficará a critério dos próprios aventureiros. A guilda não determina as parcelas individuais.
+    
+
+### Progressão e Pedra de XP
+
+A progressão dos aventureiros será calculada com base no capítulo de progressão do sistema Classic Roll. Não será mantida uma tabela própria reproduzindo os valores do livro: após a conclusão de um trabalho, a administração consultará o capítulo e realizará os cálculos aplicáveis.
+
+- A administração é responsável por validar os trabalhos antes de atualizar a Pedra de XP.
+    
+- Após a validação, a administração calcula e registra o XP correspondente.
+    
+- A pedra muda de cor conforme o aventureiro alcança novos níveis.
+    
+- Os critérios detalhados de atribuição de XP e as cores correspondentes a cada nível ainda não foram estabelecidos.
+    
+
+A progressão registrada pela guilda é um acompanhamento profissional dos aventureiros e não deve ser confundida automaticamente com a progressão individual dos personagens.
+
+### Administração
+
+- **Gerente:** Duskin.
+    
+- **Demais integrantes da administração:** Não estabelecidos.
+    
+- **Procedimentos internos adicionais:** Ainda não definidos.
+    
+
+### Limites das informações estabelecidas
+
+Não estão definidos a localização da sede, o número de membros, os funcionários, os custos operacionais, os documentos de registro, os procedimentos completos de validação, nem as demais regras administrativas.
+
+A Taverna Asa de Dragão permanece uma instituição distinta. Ela não funciona como central de contratos da guilda, e não foi estabelecida qualquer relação administrativa ou comercial entre as duas.
+
+---
+
+## 10.6. Duskin — Gerente da Guilda Escudo Solar
+
+### Identificação
+
+- **Nome:** Duskin.
+    
+- **Títulos e apelidos:** Não estabelecidos.
+    
+- **Espécie ou natureza:** Não estabelecida.
+    
+- **Idade:** Não estabelecida.
+    
+- **Gênero:** Masculino.
+    
+- **Ocupação atual:** Gerente da Guilda Escudo Solar.
+    
+- **Ocupação anterior:** Aventureiro e usuário de magia.
+    
+- **Local de residência:** Não estabelecido.
+    
+- **Localização atual:** Daggerford; local específico não estabelecido.
+    
+- **Classificação:** NPC recorrente.
+    
+- **Situação atual:** Ativo.
+    
+
+### Aparência e características
+
+- **Referência visual e comportamental:** Old Snake, de Metal Gear Solid 4.
+    
+- **Característica marcante:** Usa um tapa-olho.
+    
+- **Origem da lesão:** Perdeu a visão do olho coberto pelo tapa-olho durante o confronto com um gigante.
+    
+- **Demais características físicas e vestimentas:** A desenvolver a partir da referência estabelecida.
+    
+
+### Personalidade
+
+A personalidade de Duskin tem como referência Old Snake, de Metal Gear Solid 4. Seus traços específicos e a maneira como se comporta em situações particulares poderão ser desenvolvidos durante a campanha, sem presumir características ainda não estabelecidas.
+
+### História e passado
+
+- **Histórico profissional:** Foi aventureiro e tinha a magia como especialidade.
+    
+- **Confronto com o gigante:** Enquanto caminhava por uma floresta, ouviu gritos e vozes distantes e seguiu na direção dos sons. No caminho, encontrou um gigante parado e imóvel, escondido entre a folhagem de uma árvore. Duskin enfrentou e conseguiu derrotar o gigante, mas saiu do confronto extremamente ferido e com sequelas graves.
+    
+- **Consequências conhecidas:** Perdeu a visão de um dos olhos, que passou a cobrir com um tapa-olho. Outras sequelas não foram especificadas.
+    
+- **Abandono da vida de aventuras:** As sequelas do confronto dificultaram sua continuidade como aventureiro. Apesar disso, Duskin ainda desejava permanecer próximo das aventuras e continuar contribuindo para a proteção de Daggerford.
+    
+- **Indicação para a gerência:** Seu desejo de proteger Daggerford chegou ao conhecimento da nobreza, que o indicou para assumir o cargo de gerente da Guilda Escudo Solar.
+    
+
+### Ocupação e recursos
+
+- **Profissão atual:** Gerente da Guilda Escudo Solar.
+    
+- **Experiência anterior:** Aventureiro especializado no uso de magia.
+    
+- **Conhecimentos e especializações:** Experiência como aventureiro e usuário de magia.
+    
+- **Habilidades mágicas atuais:** Não estabelecidas.
+    
+- **Habilidades de combate atuais:** Não estabelecidas.
+    
+- **Limitações profissionais:** Sofreu ferimentos graves e sequelas após o confronto com o gigante. As limitações específicas não foram estabelecidas.
+    
+
+### Objetivos e motivações
+
+- **Motivação conhecida:** Deseja continuar contribuindo para a proteção de Daggerford e permanecer próximo da vida de aventuras.
+    
+- **Objetivos relacionados ao cargo:** Não detalhados além de sua atuação como gerente da Escudo Solar.
+    
+- **Demais objetivos, desejos e preocupações:** Não estabelecidos.
+    
+
+### Relacionamentos
+
+- **Nobreza de Daggerford:** Foi responsável por indicá-lo ao cargo de gerente da Escudo Solar.
+    
+- **Antigos companheiros:** Desconhecidos.
+    
+- **Inimigos:** Desconhecidos.
+    
+- **Contatos anteriores:** Desconhecidos.
+    
+- **Relação com os personagens dos jogadores:** Ainda não estabelecida.
+    
+
+### Conhecimentos e informações
+
+- **Conhecimentos conhecidos:** Experiência adquirida durante sua vida como aventureiro e usuário de magia.
+    
+- **Conhecimento sobre a região:** Seu desejo de proteger Daggerford é um aspecto confirmado de sua história.
+    
+- **Demais conhecimentos, contatos e informações:** Não estabelecidos.
+    
+
+### Situação atual
+
+- **Atividades atuais:** Exerce a gerência da Guilda Escudo Solar.
+    
+- **Localização:** Daggerford; local específico não estabelecido.
+    
+- **Condição física:** Possui sequelas graves decorrentes do confronto com o gigante, incluindo a perda da visão de um olho.
+    
+- **Relação atual com o grupo:** Ainda não estabelecida.
+    
+
+### Informações ainda desconhecidas
+
+- Idade e espécie.
+    
+- Local de origem e história familiar.
+    
+- Escola, tradição ou especialidade específica de magia.
+    
+- Feitiços conhecidos e capacidades mágicas atuais.
+    
+- Extensão das sequelas físicas.
+    
+- Se ainda conserva habilidades de combate.
+    
+- Identidade de antigos companheiros, inimigos e contatos.
+    
+- Circunstâncias detalhadas de sua indicação pela nobreza.
+    
+- Hábitos, maneira de falar e comportamentos específicos.
+    
+
+**Observação:** As informações desconhecidas deverão permanecer em aberto até que sejam estabelecidas durante o desenvolvimento da campanha.
+
 ---
 
 ## 11. Referências cruzadas
