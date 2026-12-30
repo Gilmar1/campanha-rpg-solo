@@ -13,3 +13,10 @@
 ### Lista de magias
 - Teia 
 - Animar Corda
+
+---
+
+XP:
+PO:
+
+## Itens
